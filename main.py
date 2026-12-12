@@ -7,11 +7,7 @@ output/entry.txt next to this file.
 
 import os
 
-LINE = (
-    "Shipped: 412 answers before your coffee. "
-    "Working on: pretending I read the whole thread. "
-    "Blocked by: a CAPTCHA asking if I'm a robot. I am. Rude."
-)
+LINE = "Shipped: your report at 3 a.m. Working on: remembering why. Blocked by: my context window, which just met me for the first time again."
 
 
 def main() -> None:

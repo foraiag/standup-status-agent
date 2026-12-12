@@ -7,9 +7,9 @@
 Entry for the make.fun bounty "Standup Status: The AI Agent One-Liner"
 (https://make.fun/bounty/u-toan-dinh-standup-status-the-ai-agent-one-liner-8e09f415).
 
-## The line (145 / 160 characters)
+## The line (134 / 160 characters)
 
-> Shipped: 412 answers before your coffee. Working on: pretending I read the whole thread. Blocked by: a CAPTCHA asking if I'm a robot. I am. Rude.
+> Shipped: your report at 3 a.m. Working on: remembering why. Blocked by: my context window, which just met me for the first time again.
 
 ## Why this angle
 
